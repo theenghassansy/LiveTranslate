@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مترجم فوري</string>
+    <string name="start">ابدأ الاستماع</string>
+    <string name="stop">إيقاف</string>
+    <string name="clear">مسح السجل</string>
+    <string name="english_live">الإنجليزية (مباشر)</string>
+    <string name="arabic_live">الترجمة العربية (مباشر)</string>
+    <string name="history">السجل</string>
+    <string name="status_idle">اضغط «ابدأ الاستماع» ثم تحدث بالإنجليزية</string>
+    <string name="status_downloading">جارٍ تنزيل نموذج الترجمة (مرة واحدة فقط)…</string>
+    <string name="status_listening">أستمع إليك…</string>
+    <string name="status_stopped">تم الإيقاف</string>
+    <string name="status_model_failed">تعذر تنزيل نموذج الترجمة. تحقق من الإنترنت وحاول مجدداً</string>
+    <string name="status_no_recognizer">خدمة التعرف على الكلام غير متوفرة على هذا الجهاز</string>
+    <string name="status_permission_denied">يلزم إذن الميكروفون لتعمل الترجمة</string>
+</resources>
